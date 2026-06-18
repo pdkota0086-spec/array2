@@ -1,0 +1,18 @@
+<html>
+    <body>
+        <h1>arrays 2 html</h1>
+        <p id="mnb"></p>
+        <p id="ty"></p>
+        <p id="qaz"></p>
+        <p id="wsx"></p>
+        <script>
+            var cars=["bmw","mwrcedes","koniseeg","buggti","tata","kwid"]
+            document.getElementById("mnb").innerHTML=cars[5];
+            document.getElementById("ty").innerHTML=cars.join("+");
+            document.getElementById("qaz").innerHTML=cars;
+            cars.pop();
+            cars.pop();
+            document.getElementById("wsx").innerHTML=cars;
+        </script>
+    </body>
+</html>
